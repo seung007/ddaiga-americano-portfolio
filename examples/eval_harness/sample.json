@@ -1,0 +1,27 @@
+{
+  "truth": {
+    "q1": "disk_full",
+    "q2": "disk_full",
+    "q3": "expired_key",
+    "q4": "bad_config",
+    "q5": null,
+    "q6": "expired_key"
+  },
+  "held": ["q5", "q6"],
+  "before": {
+    "q1": ["disk_full", "disk_full", "disk_full"],
+    "q2": [null, null, "disk_full"],
+    "q3": [null, null, null],
+    "q4": ["bad_config", "bad_config", null],
+    "q5": [null, null, null],
+    "q6": [null, "expired_key", null]
+  },
+  "after": {
+    "q1": ["disk_full", "disk_full", "disk_full"],
+    "q2": ["disk_full", "disk_full", "disk_full"],
+    "q3": ["expired_key", null, "expired_key"],
+    "q4": ["bad_config", "disk_full", null],
+    "q5": ["disk_full", "disk_full", null],
+    "q6": ["expired_key", "expired_key", "expired_key"]
+  }
+}
